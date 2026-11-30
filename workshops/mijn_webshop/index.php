@@ -8,10 +8,16 @@
   </head>
   <body>
 
+  <!-- hier calls de header php file van includes -->
     <?php include "includes/header.php" ?>
 
   <?php 
   include "includes/db.php";
+  // ik zal dit proberen om te uitleggen
+  // $producten is een variabel
+  // ik ga eventjes enegels hier gebruiken
+  // it wil call to producten from the database
+  // then it 
   $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
   ?>
 

@@ -1,6 +1,7 @@
 
 #head {
     background-color:#000000 ;
+    /* flex maakt het zodat de content van je websites op een specefieke rij of colum */
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
@@ -31,13 +32,12 @@
     gap: 20px;
     width: 100%; 
     padding-left: 0px;
-    /* padding-bottom: 5%; */
 }
 
 body {
     background-color: #176546;
 
-    /* hier is dat de website automatisch padding en margin geeft  */
+    /* hier is dat de website automatisch padding en margin geeft en je moet tegen het zeggen dat het niet doet */
     padding: 0px;
     margin: 0px;
     font-family: "Comic Sans MS" , "Comic Sans" , cursive;
@@ -71,7 +71,7 @@ body {
 }
 
 
-/* hier zorgt ervoor dat de producten van de website in order en netjes op een grid zijn. */
+/* hier zorgt ervoor dat de producten van de website in order en netjes zijn. */
 .producten {
 
      display:flex;
@@ -84,6 +84,7 @@ body {
     grid-template-columns: auto auto auto;  */
 }
 
+/* hier zorgt ervoor dat de website zich zelf gaat corigeren wanneer het website word kleiner */
 @media (max-width: 600px) {
     #producten {
         grid-template-columns: auto;
@@ -129,9 +130,7 @@ body {
     flex-direction: column;
     justify-content: space-evenly;
     color: #ffffff;
-    /* text align makes it so that the text is aligned with something */
     text-align: center;
-    /* line height controls the "Y" position of the text */
     line-height: 125%;
     font-size: 100%;
     font-family: "Comic Sans MS" , "Comic Sans" , cursive;;
