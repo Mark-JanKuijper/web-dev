@@ -13,15 +13,18 @@
 
   <?php 
   include "includes/db.php";
+  // ik begrijp dit niet helemaal
   // ik zal dit proberen om te uitleggen
   // $producten is een variabel
-  // ik ga eventjes enegels hier gebruiken
+  // ik ga eventjes engels hier gebruiken
   // it wil call to producten from the database
-  // then it 
+  // then it use that info from the database to set everything up
+  // the images, name , prijs , info all that jazz
   $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
   ?>
 
 <div class="producten">
+  <!-- foreach makes it so that each products get placed -->
   <?php foreach ($producten as $product) { ?>
   <div class="content">
     <img src="images/1x/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam'] ?>">
