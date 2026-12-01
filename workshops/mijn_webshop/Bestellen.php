@@ -12,6 +12,13 @@
   <div id="container">
 
     <div id="head_detail">
+      <?php 
+      include "includes/db.php";
+      $id = $_GET['id'] ?? 0;
+      $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
+      $stmt->execute([$id]);
+      $product = $stmt->fetch();
+       ?>
       <?php include "includes/header.php"?>
       <div id="return"><a href="index.php">back</a></div>
     </div>
@@ -29,12 +36,11 @@
         </div>
       </div>
     </div>
-
     
+    <form action="bedankt.php" method="post" class="formulier">
+    <input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
 
-    <form class="formulier">
-
-    <h2>Bestellen</h2>
+    <h2>Bestellen <?php echo $product['naam']; ?></h2>
         <div class="veld">
             <label for="voornaam">Voornaam</label>
             <input type="text" name="voornaam" id="voornaam" placeholder="Bijvoorbeeld: Jose" required>
@@ -61,6 +67,7 @@
         </div>
 
         <input type="submit" value="Bestelling plaatsen" class="knop">
+        
     </form>
 
 
