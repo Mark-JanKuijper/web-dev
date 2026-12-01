@@ -10,7 +10,7 @@ $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
 $stmt->execute([$_POST['product_id'] ?? 0]);
 $product = $stmt->fetch()
 ?>
-<p><a href="index.php">Terug naar webshop</a></p>
+<p><a href="index.php">&larr; Terug naar webshop</a></p>
 
 <?php include "includes/header.php"; ?>
 

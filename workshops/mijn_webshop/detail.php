@@ -21,7 +21,7 @@
       $product = $stmt->fetch();
       ?>
       <?php include "includes/header.php"?>
-      <div id="return"><a href="index.php">back</a></div>
+      <div id="return"><a href="index.php">&larr; back</a></div>
     </div>
 
     <?php if ($product) { ?>
