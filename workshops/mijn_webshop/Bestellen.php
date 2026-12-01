@@ -35,6 +35,7 @@
     </div>
     
     <!-- this here is the formulier  -->
+     <!-- post here makes it so that it send the user anynosmously -->
     <form action="bedankt.php" method="post" class="formulier">
     <input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
     
