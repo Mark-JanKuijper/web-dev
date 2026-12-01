@@ -22,13 +22,19 @@
   // the images, name , prijs , info all that jazz
   $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
   ?>
+  
 
 <div class="producten">
   <!-- foreach makes it so that each products get placed -->
   <?php foreach ($producten as $product) { ?>
   <div class="content">
+    <!-- echo in php means that wat ever nxt up is comes out as text or images so in this case is it an image -->
+     <!-- arrays work essentially the same as in javascript -->
     <img src="images/1x/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam'] ?>">
     <div class="name"><?php echo $product['naam']; ?></div>
+    <!-- number format i believe pressents the numbers in a way. -->
+     <!-- voor example in the database you cant really use , (comma)  -->
+      <!-- but you can use it here by saying that it should place the comma -->
     <div class="price">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></div>
     <div class="info_koop"><a href="detail.php?id=<?php echo $product['id']; ?>">Info/Koop</a></div>
   </div>

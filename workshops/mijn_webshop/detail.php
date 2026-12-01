@@ -13,8 +13,9 @@
 
     <div id="head_detail">
       <?php 
+      // this whole thing is for the database to get all the necesary information form.
       include "includes/db.php";
-      // de id here is uit de link: detail.php?id=2 geeft 2
+      // $_get goes and request something from the database
       $id = $_GET['id'] ?? 0;
       $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
       $stmt->execute([$id]);
@@ -37,6 +38,7 @@
       </div>
     </div>
 
+    <!-- this here is to make sure that it doenst crash when a page is selected that doesnt exist -->
     <?php } else { ?>
     <p>dit product bestaat niet</p>
     <?php } ?>

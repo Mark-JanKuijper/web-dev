@@ -20,6 +20,7 @@
       $product = $stmt->fetch();
        ?>
       <?php include "includes/header.php"?>
+      <!-- &larr is arrow facing left -->
       <div id="return"><a href="index.php">&larr; back</a></div>
     </div>
 
@@ -33,12 +34,20 @@
       </div>
     </div>
     
+    <!-- this here is the formulier  -->
     <form action="bedankt.php" method="post" class="formulier">
     <input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
-
+    
     <h2>Bestellen <?php echo $product['naam']; ?></h2>
+    <!-- labels and inputs -->
         <div class="veld">
+          <!-- labels are for text above inputs and need be connected to inputs via the for  -->
             <label for="voornaam">Voornaam</label>
+            <!-- and the inputs have a type, naam, id and placeholder oh en can be required -->
+             <!-- inputs can be alot of things. like text, email number etc -->
+              <!-- name and id are i think for the connecting to the label -->
+               <!-- placeholder is for placeholder (shocking) -->
+                <!-- required is saying that it should be fulled in before completing the order -->
             <input type="text" name="voornaam" id="voornaam" placeholder="Bijvoorbeeld: Jose" required>
         </div>
 
@@ -54,10 +63,13 @@
 
         <div class="veld">
             <label for="aantal">Aantal</label>
+            <!-- min is the minimum number and max is the maximal number that the input can accept -->
+             <!-- value is just the base number already fulled in the form -->
             <input type="number" name="aantal" id="aantal" min="1" max="99" value="1" required>
         </div>
 
         <div class="veld vinkje">
+          <!-- check box is a box that you have to fil in -->
             <input type="checkbox" name="voorwaarden" id="voorwaarden" required>
             <label for="voorwaarden">Ik ga akkoord met de voorwaarden</label>
         </div>
