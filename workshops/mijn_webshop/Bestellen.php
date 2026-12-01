@@ -24,16 +24,12 @@
     </div>
 
     <div id="product_detail">
-      <div id="content_detail"><img src="images/1x/circle.png" alt="Circle"></div>
+      <div id="content_detail"><img src="images/1x/<?php echo$product['afbeelding']; ?>" alt="Circle"></div>
       <div id="info">
-        <p>Circle</p>
-        <h2>De Circle is een classieke vorm, die voor alles is gebruikt. Will jij een wiel maken? circle. Een tandwiel?
-          circle. Iets anders dat is niet een wiel? CIRCLE! Koop nu de circle vandaag en gebruik het voor wat je wilt!
+        <p><?php echo $product['naam'] ?></p>
+        <h2><?php echo $product['omschrijving']; ?>
         </h2>
-        <div id="price">&euro; 20,99</div>
-        <div id="buy">
-          <a href="bestellen.php">Bestellen</a>
-        </div>
+        <div id="price">&euro; <?php echo number_format($product['prijs'], 2, ",", "."); ?></div>
       </div>
     </div>
     
