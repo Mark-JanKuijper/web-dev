@@ -3,6 +3,7 @@
     background-color:#000000 ;
     /* flex maakt het zodat de content van je websites op een specefieke rij of colum */
     display: flex;
+    /* je kan het dan specificeren dat je wilt het in een rij of een column of iets anders */
     flex-direction: column;
     justify-content: space-evenly;
     color: #ffffff;
@@ -18,6 +19,8 @@
 .menu {
     display: flex;
     color: #ffffff;
+    /* flex wrap maakt het dat content of items in een wrap gaan. dus als er veel te veel items zijn op een lijn
+    dan gaat het items die er over zijn om wrappen naar de volgende regel */
     flex-wrap: wrap;
     
 }
@@ -54,6 +57,7 @@ body {
 }
 
 #footer ul {
+    /* hier maakt het dat de bolletjes die je normaal ziet bij de lijstjes weg halen */
     list-style: none;
 }
 
