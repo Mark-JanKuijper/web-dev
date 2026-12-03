@@ -16,15 +16,18 @@
     
 }
 
+/* dit hier was voor de menu in de header maar ik heb gekozen om die weg te halen  */
+/*  
 .menu {
     display: flex;
-    color: #ffffff;
+    color: #ffffff;*/
     /* flex wrap maakt het dat content of items in een wrap gaan. dus als er veel te veel items zijn op een lijn
     dan gaat het items die er over zijn om wrappen naar de volgende regel */
-    flex-wrap: wrap;
+    /* flex-wrap: wrap; 
     
-}
+}*/
 
+/*  
 .menu ul{
     list-style: none;
     display: flex;
@@ -36,6 +39,8 @@
     width: 100%; 
     padding-left: 0px;
 }
+*/
+
 
 body {
     background-color: #176546;
@@ -238,4 +243,14 @@ input.knop {
     border: none;
     font-size: 16px;
     cursor: pointer;
+}
+
+/* bedankt pagina */
+.bedankt_text {
+    color: #ffffff;
+    text-align: center;
+}
+
+.bedankt_text a {
+    color: #80dff0;
 }

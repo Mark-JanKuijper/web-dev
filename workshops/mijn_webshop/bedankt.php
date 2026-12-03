@@ -1,4 +1,15 @@
 
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>detail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
 <?php 
 include "includes/db.php"; 
 
@@ -11,17 +22,19 @@ $stmt->execute([$_POST['product_id'] ?? 0]);
 $product = $stmt->fetch()
 ?>
 
-<p><a href="index.php">&larr; Terug naar webshop</a></p>
-
 <?php include "includes/header.php"; ?>
 
-<h2>Bedankt, <?php echo $voornaam; ?>!</h2>
-<p>Je bestelling van de <strong><?php echo $product['naam']; ?></strong> is ontvangen.</p>
+ <div class="bedankt_text">
+  <p><a href="index.php">&larr; Terug naar webshop</a></p>
 
-<?php $totaal = $aantal * $product['prijs']; ?>
-<p>
+  <h2>Bedankt, <?php echo $voornaam; ?>!</h2>
+  <p>Je bestelling van de <strong><?php echo $product['naam']; ?></strong> is ontvangen.</p>
+
+  <?php $totaal = $aantal * $product['prijs']; ?>
+  <p>
     Aantal: <?php echo htmlspecialchars($aantal); ?><br>
     Totaal: &euro; <?php echo number_format($totaal, 2, ',', '.'); ?>
-</p>
+  </p>
+ </div>
 
 <?php include "includes/footer.php"; ?>
