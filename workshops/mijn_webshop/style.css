@@ -256,6 +256,7 @@ input.knop {
 .bedankt_text {
     color: #ffffff;
     text-align: center;
+    font-size: 140%;
 }
 
 .bedankt_text a {
