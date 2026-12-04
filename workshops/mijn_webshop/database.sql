@@ -18,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `mijn_webshop`
+-- Database: `u260369_mijn_webshop`
 --
 
 -- --------------------------------------------------------
@@ -33,7 +33,7 @@ CREATE TABLE `producten` (
   `prijs` decimal(6,2) NOT NULL,
   `omschrijving` text,
   `afbeelding` varchar(100) DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) 
 
 --
 -- Gegevens worden geëxporteerd voor tabel `producten`
