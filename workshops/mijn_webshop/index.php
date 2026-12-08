@@ -30,7 +30,7 @@
   <div class="content">
     <!-- echo in php means that wat ever nxt up is comes out as text or images so in this case is it an image -->
      <!-- arrays work essentially the same as in javascript -->
-    <img src="images/1x/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam'] ?>">
+    <div class="foto"><img src="images/1x/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam'] ?>"></div>
     <div class="name"><?php echo $product['naam']; ?></div>
     <!-- number format i believe pressents the numbers in a way. -->
      <!-- voor example in the database you cant really use , (comma)  -->
