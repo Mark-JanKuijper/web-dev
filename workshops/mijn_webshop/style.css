@@ -302,3 +302,17 @@ input.knop {
     overflow: hidden;
     border-radius: 4px;
 }
+
+/* challenge 2.3   20 xp */
+
+.info_koop{
+    transition: 200ms;
+}
+
+.info_koop:hover{
+    transform: translateY(-5px) scale(1.03);
+}
+
+.info_koop:active{
+    transform: translateY(0px) scale(1);
+}
