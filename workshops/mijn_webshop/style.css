@@ -262,3 +262,16 @@ input.knop {
 .bedankt_text a {
     color: #80dff0;
 }
+
+
+
+/* challenge 1.1    10 xp */ 
+
+/* Comma Combinator */
+/*  het combineren van 2 tags om ze allebei mee te tellen, met een comma (,)*/
+
+/* child selector */
+/* selecteer een 'kind' (een tag binnen een tag) van een tag met de > pijl */
+
+/* universal selector */
+/* selecteer alle tags met een * ster */
