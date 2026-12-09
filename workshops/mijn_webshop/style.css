@@ -378,3 +378,50 @@ input.knop {
     grid-template-columns: repeat(auto-fill, minmax(350px,1fr));
     gap: 20px;
 }
+
+/* challenge 6.1      10xp */
+
+.menu {
+    display: flex;
+    color: #ffffff;
+    /* flex wrap maakt het dat content of items in een wrap gaan. dus als er veel te veel items zijn op een lijn
+    dan gaat het items die er over zijn om wrappen naar de volgende regel */
+    flex-wrap: wrap;
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    width: 100%; 
+    padding-left: 0px;
+}
+    
+.menu li:nth-child(1)::before{
+    content:"✉️";
+    }
+
+.menu li:nth-child(2)::after{
+    content:"📓";
+    }
+
+.menu li:nth-child(3)::before{
+    content:"🏠";
+    }
+
+#return::after{
+    content: "←";
+    }
+
+h2::after {
+    content: "";
+    display: block;
+    width: auto;
+    height: 4px;
+    background-color: var(--product_back_color);
+    margin-top: 8px;
+}
