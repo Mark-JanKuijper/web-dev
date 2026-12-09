@@ -81,7 +81,7 @@ body {
 
 .content {
     height: auto;
-    width: 350px;
+    /* width: 350px; */
     background-color:var(--product_back_color);
     margin-left: 0.5%;
     margin-top: 1%;
@@ -92,10 +92,10 @@ body {
 /* hier zorgt ervoor dat de producten van de website in order en netjes zijn. */
 .producten {
 
-     display:flex;
+     /* display:flex;
     flex-wrap: wrap;
     gap: 5%;
-    justify-content: center; 
+    justify-content: center;  */
 
     /* dit hier was de vorige versie */
     /* display: grid;
@@ -368,4 +368,13 @@ input.knop {
 }
 .content:nth-child(6){
     animation-delay: 0.5s;
+}
+
+/* challenge 5.1      10xp*/
+
+.producten{
+    display: grid;
+    /* deze code er onder maakt het dat je kan je venster keiner maken en het gaat zichzelf aanpasen om te pasen bij de website */
+    grid-template-columns: repeat(auto-fill, minmax(350px,1fr));
+    gap: 20px;
 }
