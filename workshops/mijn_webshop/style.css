@@ -44,7 +44,7 @@
 
 
 body {
-    background-color: #176546;
+    background-color:var(--backround_color);
 
     /* hier is dat de website automatisch padding en margin geeft en je moet tegen het zeggen dat het niet doet */
     padding: 0px;
@@ -61,8 +61,8 @@ body {
 
     width: auto;
     height: auto;
-    background-color: #535353;
-    color: #ffffff;
+    background-color:var(--footer_color);
+    color:var(--text_white);
     padding-bottom: 5%;
     margin-top: 10vh; 
     
@@ -80,7 +80,7 @@ body {
 .content {
     height: auto;
     width: 350px;
-    background-color: #80dff0;
+    background-color:var(--product_back_color);
     margin-left: 0.5%;
     margin-top: 1%;
     border-radius: 10%;
@@ -108,7 +108,7 @@ body {
 }
 
 .content {
-    background-color: #80dff0;
+    background-color:var(--product_back_color);
 }
 
 .content img {
@@ -141,7 +141,7 @@ body {
 /* hier is de style voor detail.html */
 
 #head_detail {
-        background-color:#000000 ;
+        background-color:var(--backround_color_dark) ;
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
@@ -158,14 +158,14 @@ body {
 
 #return a {
 
-    background-color: #000000;
+    background-color: var(--backround_color_dark);
     color: #80f0dd;
     font-family: "Comic Sans MS" , "Comic Sans" , cursive; ;
     font-size: 240%;
 }
 
 #content_detail{
-    background-color: #80dff0;
+    background-color: var(--product_back_color);
     margin: 1%;
     display: flex;
     justify-content: center;
@@ -191,7 +191,7 @@ body {
 
 
 #info {
-    color: #ffffff;
+    color: var(--text_white);
     margin-top: 50px;
     font-size: 50px;
     font-family: "Comic Sans MS" , "Comic Sans" , cursive;
@@ -214,7 +214,7 @@ body {
 
 .formulier {
     max-width: 400px;
-    color: #ffffff;
+    color:var(--text_white);
 }
 
 .veld {
@@ -231,7 +231,7 @@ body {
 .veld select {
     width: 100%;
     padding: 8px;
-    border: 1px solid #cccccc;
+    border: 1px solid var(--border_color);
     border-radius: 4px;
     font-size: 16px;
 }
@@ -254,13 +254,13 @@ input.knop {
 
 /* bedankt pagina */
 .bedankt_text {
-    color: #ffffff;
+    color: var(--text_white);
     text-align: center;
     font-size: 140%;
 }
 
 .bedankt_text a {
-    color: #80dff0;
+    color: var(--footer_color);
 }
 
 
@@ -292,9 +292,9 @@ input.knop {
 }
 
 .producten img:hover{
-    background-color: #787878;
+    background-color: var(--hover_color);
     transform: translateY(-8px) scale(1.1);
-    box-shadow: 0px 12px 24px #000000;
+    box-shadow: 0px 12px 24px var(--backround_color_dark);
 }
 
 /* challenge 2.2    10xp */
@@ -315,4 +315,17 @@ input.knop {
 
 .info_koop:active{
     transform: translateY(0px) scale(1);
+}
+
+/* challenge 3.1     10 xp */
+
+:root {
+    --backround_color:#176546;
+    --product_back_color:#80dff0;
+    --backround_color_dark:#000000 ;
+    --footer_color:#535353;
+    --text_white:#FFFFFF;
+    --text_black:#000000;
+    --hover_color:#787878;
+    --border_color:#cccccc;
 }
