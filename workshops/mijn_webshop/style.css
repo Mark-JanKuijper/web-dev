@@ -1,19 +1,21 @@
 
 #head {
-    background-color:#000000 ;
+    background-color:var(--backround_color_dark) ;
     /* flex maakt het zodat de content van je websites op een specefieke rij of colum */
     display: flex;
     /* je kan het dan specificeren dat je wilt het in een rij of een column of iets anders */
     flex-direction: column;
     justify-content: space-evenly;
-    color: #ffffff;
+    color: var(--text_white);
     /* text align makes it so that the text is aligned with something */
     text-align: center;
     /* line height controls the "Y" position of the text */
     line-height: 200%;
     font-size: 200%;
-    font-family: "Comic Sans MS" , "Comic Sans" , cursive;;
-    
+    font-family:var(--font_kop);
+    font-weight: 400;
+    font-style: normal;
+
 }
 
 /* dit hier was voor de menu in de header maar ik heb gekozen om die weg te halen  */
@@ -49,7 +51,7 @@ body {
     /* hier is dat de website automatisch padding en margin geeft en je moet tegen het zeggen dat het niet doet */
     padding: 0px;
     margin: 0px;
-    font-family: "Comic Sans MS" , "Comic Sans" , cursive;
+    font-family: var(--font_text);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -119,19 +121,19 @@ body {
 
 .name {
     font-size: 20px;
-    font-family:"Comic Sans MS" , "Comic Sans" , cursive;
+    font-family:var(--font_text);
     text-align: center;
     margin-top: -2%;
 }
 
 .info_koop {
-    font-family:"Comic Sans MS" , "Comic Sans" , cursive;
+    font-family:var(--font_text);
     font-size: 20px;
     text-align: center;
 }
 
 .price {
-    font-family:"Comic Sans MS" , "Comic Sans" , cursive;
+    font-family:var(--font_text);
     font-weight: bold;
     text-align: center;
 }
@@ -149,7 +151,7 @@ body {
     text-align: center;
     line-height: 125%;
     font-size: 100%;
-    font-family: "Comic Sans MS" , "Comic Sans" , cursive;;
+    font-family: var(--font_text);;
 }
 
 #return {
@@ -160,7 +162,7 @@ body {
 
     background-color: var(--backround_color_dark);
     color: #80f0dd;
-    font-family: "Comic Sans MS" , "Comic Sans" , cursive; ;
+    font-family: var(--font_text); ;
     font-size: 240%;
 }
 
@@ -194,7 +196,7 @@ body {
     color: var(--text_white);
     margin-top: 50px;
     font-size: 50px;
-    font-family: "Comic Sans MS" , "Comic Sans" , cursive;
+    font-family:var(--font_text);
     text-align: center;
     
 }
@@ -205,7 +207,7 @@ body {
 
 #buy {
     font-size: 50%;
-    font-family: "Comic Sans MS" , "Comic Sans" , cursive;
+    font-family:var(--font_text);
     font-weight: bolder;
 }
 
@@ -328,4 +330,15 @@ input.knop {
     --text_black:#000000;
     --hover_color:#787878;
     --border_color:#cccccc;
+  
+  
+  
+
+}
+
+/* challenge 3.2     10xp */
+/* fonts toegevoegd */
+:root {
+    --font_kop:"Alegreya SC", serif;;
+    --font_text:"Comic Sans MS" , "Comic Sans" , cursive;
 }
