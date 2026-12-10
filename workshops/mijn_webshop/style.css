@@ -368,7 +368,11 @@ h3{
 /* challenge 3.5     20xp */
 
 body{
-    background: linear-gradient(80deg, var(--backround_color),var(--backround_color_dark))
+    background: linear-gradient(160deg, var(--backround_color),var(--backround_color_dark))
+}
+
+.producten{
+    background: linear-gradient(160deg, var(--backround_color),var(--backround_color_dark))
 }
 
 .content{
