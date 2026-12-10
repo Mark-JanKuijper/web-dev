@@ -328,7 +328,7 @@ input.knop {
     --footer_color:#535353;
     --text_white:#FFFFFF;
     --text_black:#000000;
-    --hover_color:#787878;
+    --hover_color:#4d4d4d;
     --border_color:#cccccc;
   
   
@@ -361,8 +361,20 @@ h3{
     :root{
         --backround_color: #121212;
         --product_back_color:#437881;
-        --text_white:#eeeeee;
+        --text_white:#bcbcbc;
     }
+}
+
+/* challenge 3.5     20xp */
+
+body{
+    background: linear-gradient(80deg, var(--backround_color),var(--backround_color_dark))
+}
+
+.content{
+    background-color: rgba(79, 209, 241, 0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
 }
 
 /* challenge 4.1     10xp */
