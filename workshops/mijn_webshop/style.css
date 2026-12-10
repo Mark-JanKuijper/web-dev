@@ -355,6 +355,16 @@ h3{
     color: transparent;
 }
 
+/* challenge 3.4     20xp */
+
+@media (prefers-color-scheme: dark){
+    :root{
+        --backround_color: #121212;
+        --product_back_color:#437881;
+        --text_white:#eeeeee;
+    }
+}
+
 /* challenge 4.1     10xp */
 
 @keyframes verschijnen{
