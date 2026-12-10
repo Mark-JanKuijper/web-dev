@@ -372,9 +372,9 @@ body{
 }
 
 .content{
-    background-color: rgba(79, 209, 241, 0.5);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.5);
+    background-color: rgba(79, 209, 241, 0.3);
+    backdrop-filter: blur(50px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
 /* challenge 4.1     10xp */
