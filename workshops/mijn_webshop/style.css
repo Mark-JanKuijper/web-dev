@@ -343,6 +343,18 @@ input.knop {
     --font_text:"Comic Sans MS" , "Comic Sans" , cursive;
 }
 
+/* challenge 3.3     20xp */
+#head{
+    background: linear-gradient(135deg, var(--backround_color),var(--backround_color_dark));
+}
+
+h3{
+    background: linear-gradient(90deg, #ff6b6b, #feca57);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
 /* challenge 4.1     10xp */
 
 @keyframes verschijnen{
